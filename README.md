@@ -158,8 +158,6 @@ npm install
 npm run start
 ```
 
-## API
-
 <!-- capgo-related-plugins:start -->
 ## Related Capgo Plugins
 
@@ -172,6 +170,8 @@ If you only need one isolated capability from this plugin without the full featu
 - [`@capgo/capacitor-proximity`](https://github.com/Cap-go/capacitor-proximity) ([docs](https://capgo.app/docs/plugins/proximity/)) — Focused alternative if you only need Reading device proximity sensor status. Dedicated proximity event monitoring (`enable`/`disable`/`getStatus`) with zero telemetry overhead.
 
 <!-- capgo-related-plugins:end -->
+
+## API
 
 <docgen-index>
 
