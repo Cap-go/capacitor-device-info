@@ -1,0 +1,42 @@
+{
+  "selfRepo": "Cap-go/capacitor-device-info",
+  "selfPlugin": "@capgo/capacitor-device-info",
+  "peers": [
+    {
+      "peerRepo": "Cap-go/capacitor-barometer",
+      "peerBranch": "main",
+      "peerPlugin": "@capgo/capacitor-barometer",
+      "role": "parent",
+      "sharedScope": [
+        "Onboard barometer / atmospheric pressure sensor reading (hPa)"
+      ],
+      "outOfScope": [],
+      "lastReviewedPeerSha": "181a3aee391c024b5cde63b438d5c6e31dca9f69",
+      "recordedAt": "2026-12-11T12:00:00.000Z"
+    },
+    {
+      "peerRepo": "Cap-go/capacitor-light-sensor",
+      "peerBranch": "main",
+      "peerPlugin": "@capgo/capacitor-light-sensor",
+      "role": "parent",
+      "sharedScope": [
+        "Onboard ambient light sensor reading (lux)"
+      ],
+      "outOfScope": [],
+      "lastReviewedPeerSha": "f4693d518b9b036f5201ab58b14fd3e65eb90d74",
+      "recordedAt": "2026-12-11T12:00:00.000Z"
+    },
+    {
+      "peerRepo": "Cap-go/capacitor-proximity",
+      "peerBranch": "main",
+      "peerPlugin": "@capgo/capacitor-proximity",
+      "role": "parent",
+      "sharedScope": [
+        "Onboard proximity sensor reading (distance cm / near state)"
+      ],
+      "outOfScope": [],
+      "lastReviewedPeerSha": "f208eeda850af59a2c6f552701f09b51b7dac9db",
+      "recordedAt": "2026-12-11T12:00:00.000Z"
+    }
+  ]
+}

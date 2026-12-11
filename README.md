@@ -160,6 +160,19 @@ npm run start
 
 ## API
 
+<!-- capgo-related-plugins:start -->
+## Related Capgo Plugins
+
+### Looking for a smaller, single-purpose plugin?
+
+If you only need one isolated capability from this plugin without the full feature set:
+
+- [`@capgo/capacitor-barometer`](https://github.com/Cap-go/capacitor-barometer) ([docs](https://capgo.app/docs/plugins/barometer/)) — Focused alternative if you only need Reading device barometric air pressure. Dedicated continuous barometer measurement stream (`startMeasurementUpdates`, `isAvailable`, permissions) without general system telemetry.
+- [`@capgo/capacitor-light-sensor`](https://github.com/Cap-go/capacitor-light-sensor) ([docs](https://capgo.app/docs/plugins/light-sensor/)) — Focused alternative if you only need Reading Android ambient light illuminance (lux). Focused Android event-driven light sensor listener (`lightSensorChange`) with minimal footprint.
+- [`@capgo/capacitor-proximity`](https://github.com/Cap-go/capacitor-proximity) ([docs](https://capgo.app/docs/plugins/proximity/)) — Focused alternative if you only need Reading device proximity sensor status. Dedicated proximity event monitoring (`enable`/`disable`/`getStatus`) with zero telemetry overhead.
+
+<!-- capgo-related-plugins:end -->
+
 <docgen-index>
 
 * [`getInfo()`](#getinfo)
